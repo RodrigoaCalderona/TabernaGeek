@@ -4,4 +4,7 @@ module com.tabernageek {
     requires java.sql;
     requires mysql.connector.j;
 
+    opens com.tabernageek.controller to javafx.fxml;
+
+    exports com.tabernageek;
 }
