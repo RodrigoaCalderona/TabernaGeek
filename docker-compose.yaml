@@ -1,0 +1,21 @@
+services:
+  mysql:
+    image: mysql:8.4  # versión LTS
+    container_name: tabernageek-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: RootTaberna2026  # solo para administrar; la app NO usa root
+      MYSQL_DATABASE: tabernageek  # la base se crea sola al primer arranque
+      MYSQL_USER: tabernageek_app  # usuario de la app
+      MYSQL_PASSWORD: Taberna2026  # debe ser la misma CLAVE de ConexionBD.java
+      TZ: America/Santiago
+    command:
+      - --character-set-server=utf8mb4  # tildes y ñ sin problemas
+      - --collation-server=utf8mb4_unicode_ci
+    ports:
+    volumes:
+      - mysql_data:/var/lib/mysql  # aquí viven los datos (sobreviven a
+        reinicios)
+      - ./sql:/docker-entrypoint-initdb.d:ro
+  volumes:
+    mysql_data:
