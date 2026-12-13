@@ -7,4 +7,6 @@ module com.tabernageek {
     opens com.tabernageek to javafx.fxml;
 
     exports com.tabernageek;
+    exports com.tabernageek.model;
+    opens com.tabernageek.model to javafx.fxml;
 }
