@@ -1,0 +1,47 @@
+erDiagram
+    CLIENTE ||--o{ VIDEOJUEGO : "arrienda (1 a N)"
+    CLIENTE ||--o{ JUEGO_MESA : "arrienda (1 a N)"
+    CLIENTE ||--o{ CONSOLA_ACCESORIO : "arrienda (1 a N)"
+
+    CLIENTE {
+        int id PK "AUTO_INCREMENT"
+        varchar rut UK "12345678-5"
+        varchar nombre
+        char telefono "9 digitos"
+    }
+    VIDEOJUEGO {
+        int id PK "AUTO_INCREMENT"
+        varchar codigo UK "no se modifica"
+        varchar titulo
+        varchar editorial
+        int anio_lanzamiento "1970 a 2100"
+        int piezas "1 a 500"
+        varchar estado "Arrendado, En revision, Disponible, Dado de baja"
+        int cliente_id FK
+        varchar plataforma "PlayStation, Xbox, Nintendo, PC"
+        varchar clasificacion_edad "E, E10+, T, M"
+    }
+    JUEGO_MESA {
+        int id PK "AUTO_INCREMENT"
+        varchar codigo UK "no se modifica"
+        varchar titulo
+        varchar editorial
+        int anio_lanzamiento "1970 a 2100"
+        int piezas "1 a 500"
+        varchar estado "Arrendado, En revision, Disponible, Dado de baja"
+        int cliente_id FK
+        int min_jugadores "1 a 8"
+        int duracion_min "15 a 300"
+    }
+    CONSOLA_ACCESORIO {
+        int id PK "AUTO_INCREMENT"
+        varchar codigo UK "no se modifica"
+        varchar titulo
+        varchar editorial
+        int anio_lanzamiento "1970 a 2100"
+        int piezas "1 a 500"
+        varchar estado "Arrendado, En revision, Disponible, Dado de baja"
+        int cliente_id FK
+        varchar tipo_equipo "Consola portatil, Control adicional, Set electronico de mesa"
+        varchar condicion_energia "Excelente, Buena, Baja"
+    }
