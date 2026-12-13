@@ -4,5 +4,4 @@ module com.tabernageek {
     requires java.sql;
     requires mysql.connector.j;
 
-    exports com.tabernageek;
 }
