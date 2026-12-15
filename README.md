@@ -39,7 +39,7 @@ Al abrir la ventana debe aparecer la tabla con 10 ítems (4 videojuegos, 3 juego
 | Dato | Valor |
 |---|---|
 | Servidor | `localhost` |
-| Puerto | `3308` (el 3306 queda libre por si tienes otro MySQL) |
+| Puerto | `3309` (el 3306 queda libre por si tienes otro MySQL) |
 | Base de datos | `tabernageek` |
 | Usuario de la app | `tabernageek_app` (solo SELECT, INSERT, UPDATE, DELETE) |
 | Clave | `Taberna2026` |
@@ -64,7 +64,7 @@ docker compose logs -f mysql  # ver qué está haciendo MySQL
 | Mensaje / síntoma | Causa y solución |
 |---|---|
 | *"No se pudo leer la base de datos. ¿Está encendido Docker?"* | Docker apagado o MySQL aún arrancando. `docker compose up -d`, espera y reabre la app. |
-| `Communications link failure` | Igual que arriba, o el puerto 3308 está ocupado: cambia `127.0.0.1:3308:3306` en `docker-compose.yml` **y** el puerto en `ConexionBD.java`. |
+| `Communications link failure` | Igual que arriba, o el puerto 3309 está ocupado: cambia `127.0.0.1:3309:3306` en `docker-compose.yml` **y** el puerto en `ConexionBD.java`. |
 | `Access denied for user 'tabernageek_app'` | Quedó un volumen antiguo con otra clave. `docker compose down -v` y de nuevo `up -d`. |
 | `Public Key Retrieval is not allowed` | En `ConexionBD.URL` agrega al final `?allowPublicKeyRetrieval=true&useSSL=false`. |
 | Las tildes o la ñ salen como `?` o `Ã³` | Falta `SET NAMES utf8mb4` o el volumen se creó con otra codificación: `down -v` y `up -d`. |
