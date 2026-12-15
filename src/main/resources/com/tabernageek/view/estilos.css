@@ -1,0 +1,157 @@
+.root {
+    -fx-base: #262d47;
+    -fx-background: #1c2237;
+    -fx-control-inner-background: #2d3556;
+    -fx-accent: #d9a441;
+    -fx-focus-color: #d9a441;
+    -fx-faint-focus-color: transparent;
+    -fx-text-base-color: #f3e9d2;
+    -fx-font-family: "Segoe UI", "Arial";
+    -fx-font-size: 14px;
+    -fx-background-color: #1c2237;
+}
+
+.label {
+    -fx-text-fill: #f3e9d2;
+}
+
+.encabezado {
+    -fx-background-color: #5b3a26;
+    -fx-border-color: #d9a441;
+    -fx-border-width: 0 0 3 0;
+}
+
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2c46d;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #ead9b5;
+}
+
+.resumen {
+    -fx-text-fill: #d9a441;
+    -fx-font-weight: bold;
+}
+
+.table-view {
+    -fx-background-color: #2d3556;
+    -fx-border-color: #5b3a26;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #5b3a26;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #f2c46d;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #d9a441;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #1c2237;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+    -fx-padding: 7 16 7 16;
+}
+
+.boton-primario {
+    -fx-background-color: #d9a441;
+    -fx-text-fill: #1c2237;
+}
+
+.boton-primario:hover {
+    -fx-background-color: #f2c46d;
+}
+
+.boton-secundario {
+    -fx-background-color: #5b3a26;
+    -fx-text-fill: #f3e9d2;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #7a5238;
+}
+
+.boton-peligro {
+    -fx-background-color: #a63d40;
+    -fx-text-fill: #ffffff;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #c24f52;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.titulo-form {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2c46d;
+}
+
+.seccion {
+    -fx-font-weight: bold;
+    -fx-text-fill: #d9a441;
+}
+
+.panel-tipo {
+    -fx-background-color: #232a42;
+    -fx-border-color: #5b3a26;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 5;
+}
+
+.barra-mensaje {
+    -fx-background-color: #151a2c;
+    -fx-border-color: #5b3a26;
+    -fx-border-width: 1 0 0 0;
+}
+
+.mensaje-ok {
+    -fx-text-fill: #8fd18f;
+}
+
+.mensaje-error {
+    -fx-text-fill: #ff8a80;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane {
+    -fx-background-color: #262d47;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #5b3a26;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #f2c46d;
+    -fx-font-weight: bold;
+}
