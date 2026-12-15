@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public final class ConexionBD {
-    private static final String URL = "jdbc:mysql://localhost:3308/tabernageek";
+    private static final String URL = "jdbc:mysql://localhost:3309/tabernageek";
     private static final String USUARIO = "tabernageek_app";
     private static final String CLAVE = "Taberna2026";
 
